@@ -45,7 +45,7 @@ Offensive Security Researcher | Security Tool Builder
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/davud-qasimov-798928303)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/davud-qasimov)
 &nbsp;
 [![Medium](https://img.shields.io/badge/Medium-161b22?style=flat-square&logo=medium&logoColor=ffffff)](https://medium.com/@qasimovdavud39)
 &nbsp;
